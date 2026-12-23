@@ -3,7 +3,7 @@
 
 package:
   name: r-sfheaders
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f939c9278e483a957347c48de954669285e51bd54fe17a92ce0e92e74928bdf3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
